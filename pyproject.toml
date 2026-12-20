@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aniscrape"
+version = "0.4.1b0"
+description = "AniScrape CLI for searching, downloading, and streaming anime."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "ItzzLight" }
+]
+dependencies = [
+]
+
+[project.optional-dependencies]
+py-yt-dlp = [
+  "yt-dlp>=2026.1.0",
+]
+
+[project.scripts]
+aniscrape = "aniscrape.__main__:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

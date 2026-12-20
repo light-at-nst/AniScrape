@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Tooling and test cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Local download/test artifacts
+downloads/
+.tempdl/
+.tempdl-*/
+*.mp4
+*.mkv
+*.webm
+*.vtt
+*.srt
+*.ass
+*.part
+*.ytdl
+*.tmp
